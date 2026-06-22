@@ -1,0 +1,42 @@
+{
+  "name": "apitweet",
+  "version": "0.1.0",
+  "description": "JavaScript client for ApiTweet Twitter/X APIs",
+  "license": "MIT",
+  "homepage": "https://apitweet.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aliraza948/apitweet-js.git"
+  },
+  "bugs": {
+    "url": "https://apitweet.com"
+  },
+  "keywords": [
+    "apitweet",
+    "twitter",
+    "x",
+    "api",
+    "sdk",
+    "client"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
